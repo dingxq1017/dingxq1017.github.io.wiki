@@ -1,0 +1,5 @@
+- [ ] 创建块参照 [@jidzhang](https://github.com/jidzhang)
+- [ ] 编辑/修改块参照
+- [ ] 给块添加文字属性
+- [ ] regen问题
+- [ ] clone问题和块的clone
