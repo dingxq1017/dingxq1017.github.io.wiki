@@ -1,6 +1,8 @@
 ##Ongoing
 
 - [x] 创建块参照 [@jidzhang](https://github.com/jidzhang)
+- [x] Arx里的智能指针 [@jidzhang](https://github.com/jidzhang)
+- [x] delete与close问题 [@jidzhang](https://github.com/jidzhang)
 - [ ] 编辑/修改块参照
 - [ ] 给块添加文字属性
 - [ ] regen问题
